@@ -9,7 +9,8 @@
       "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\schemas\")",
       "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\services\")",
       "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\routers\")",
-      "PowerShell(& \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\venv\\\\Scripts\\\\pip.exe\" install \"passlib[bcrypt]\")"
+      "PowerShell(& \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\venv\\\\Scripts\\\\pip.exe\" install \"passlib[bcrypt]\")",
+      "PowerShell(& \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\venv\\\\Scripts\\\\pip.exe\" uninstall passlib -y)"
     ]
   }
 }

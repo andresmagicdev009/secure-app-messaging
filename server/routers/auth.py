@@ -1,6 +1,6 @@
 from fastapi import APIRouter, Depends, HTTPException, status
 
-from main import get_db
+from database import get_db
 from schemas.user import UserRegisterRequest, RegisterResponse, ErrorResponse
 from services.auth_service import register_user
 

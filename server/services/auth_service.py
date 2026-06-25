@@ -1,15 +1,14 @@
 import sqlite3
-from passlib.context import CryptContext
+import bcrypt
 
 from schemas.user import UserRegisterRequest, RegisterResponse, RegisterResponseData
 
-# INVESTIGA: CryptContext de passlib — qué hace `schemes=["bcrypt"]` y para qué sirve `deprecated="auto"`
-pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
-
 
 def hash_password(plain_password: str) -> str:
-    # INVESTIGA: pwd_context.hash() — por qué bcrypt es seguro frente a MD5/SHA1 para contraseñas
-    return pwd_context.hash(plain_password)
+    # INVESTIGA: bcrypt.gensalt() — qué es el "salt" y por qué evita ataques de rainbow table
+    # INVESTIGA: por qué bcrypt es seguro frente a MD5/SHA1 para contraseñas (función lenta intencional)
+    salt = bcrypt.gensalt()
+    return bcrypt.hashpw(plain_password.encode("utf-8"), salt).decode("utf-8")
 
 
 def register_user(db: sqlite3.Connection, payload: UserRegisterRequest) -> RegisterResponse:
