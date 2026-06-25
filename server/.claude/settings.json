@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version)",
+      "PowerShell(pip --version)",
+      "PowerShell(& \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\venv\\\\Scripts\\\\pip.exe\" install fastapi uvicorn[standard])",
+      "PowerShell(& \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\venv\\\\Scripts\\\\python.exe\" -c \"import fastapi, uvicorn; print\\('FastAPI', fastapi.__version__\\); print\\('Uvicorn', uvicorn.__version__\\)\")",
+      "PowerShell(& \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\venv\\\\Scripts\\\\python.exe\" \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\init_db.py\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\schemas\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\services\")",
+      "PowerShell(New-Item -ItemType Directory -Force \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\routers\")",
+      "PowerShell(& \"d:\\\\Proyectos\\\\Angular\\\\secure_app_messaging\\\\server\\\\venv\\\\Scripts\\\\pip.exe\" install \"passlib[bcrypt]\")"
+    ]
+  }
+}
